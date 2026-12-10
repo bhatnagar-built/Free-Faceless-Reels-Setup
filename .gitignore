@@ -1,0 +1,21 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.cache/
+
+# Build & rendered media
+out/
+dist/
+build/
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
+
+# Secrets & OS metadata
+.env
+.DS_Store
+Thumbs.db
